@@ -1,6 +1,6 @@
 # Examen-git-9719
 
-Este proyecto consiste en la página web de un club de senderismo y desarrollada para practicar el control de versiones con Git y GitHub. Mi código de control es **9719**.
+Este proyecto consiste en la página web de un club de senderismo y desarrollada para un examen con Git y GitHub. Mi código de control es **9719**.
 
 ## Páginas de la web
 
